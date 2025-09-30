@@ -13,7 +13,7 @@
 
 .ta-logo {
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   background: #f4f4f4;
   border: 1px solid #e5e7eb;
 }
@@ -30,7 +30,7 @@
 .product-card img {
   width: 100%;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   background: #f4f4f4;
 }
 
@@ -64,7 +64,7 @@
   width: 48px;
   height: 48px;
   -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   border: 1px solid #e5e7eb;
   background: #f4f4f4;
   border-radius: 4px;
@@ -106,7 +106,7 @@ header.py-5 .img-fluid {
   max-height: 500px;
   width: auto;
   -o-object-fit: contain;
-     object-fit: contain;
+  object-fit: contain;
 }
 @media (max-width: 991.98px) {
   header.py-5 .img-fluid {
@@ -142,4 +142,5 @@ h6 {
   align-items: center;
   flex-direction: column;
   padding: 1rem;
-}/*# sourceMappingURL=style.css.map */
+} /*# sourceMappingURL=style.css.map */
+/* usa las variables globales definidas en style.css */

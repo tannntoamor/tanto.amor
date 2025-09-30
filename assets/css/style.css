@@ -1,3 +1,44 @@
+/* === Tema Claro/Oscuro (global) === */
+:root {
+  --ta-bg: #ffffff;
+  --ta-fg: #111111;
+  --ta-surface: #f7f7f7;
+  --ta-border: #e5e5e5;
+  --ta-primary: #111111;
+}
+html[data-theme="dark"] {
+  --ta-bg: #0f0f10;
+  --ta-fg: #e9e9e9;
+  --ta-surface: #161618;
+  --ta-border: #222228;
+  --ta-primary: #f1f1f1;
+}
+body {
+  background: var(--ta-bg);
+  color: var(--ta-fg);
+}
+.navbar {
+  background-color: var(--ta-surface) !important;
+  border-bottom: 1px solid var(--ta-border);
+}
+.navbar a,
+.navbar-brand,
+.nav-link {
+  color: var(--ta-fg) !important;
+}
+.card {
+  background: var(--ta-surface);
+  border-color: var(--ta-border);
+}
+.section,
+main section {
+  background: transparent;
+  color: var(--ta-fg);
+}
+hr {
+  border-color: var(--ta-border);
+}
+
 :root {
   --ink: #111;
   --muted: #6b7280;
@@ -118,7 +159,6 @@ header.py-5 {
   padding-bottom: 5rem !important;
 }
 
-
 header .display-4 {
   margin-top: 40 !important;
   margin-bottom: 0.25rem;
@@ -127,14 +167,87 @@ header p.lead {
   margin-bottom: 1rem;
 }
 
-
 header .img-fluid {
-  max-height: 500px; 
+  max-height: 500px;
   width: auto;
   object-fit: contain;
 }
 @media (max-width: 991.98px) {
   header .img-fluid {
     max-height: 240px;
+  }
+}
+
+/* === Mejora visual: sombras y estilos por tema === */
+:root {
+  --ta-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+html[data-theme="dark"] {
+  --ta-shadow: 0 2px 16px rgba(0, 0, 0, 0.6);
+}
+
+.navbar {
+  box-shadow: var(--ta-shadow);
+}
+#ta-theme-toggle-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+#ta-theme-toggle-nav .ico {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ===== Fixes de contraste (toggle + badge) ===== */
+#ta-theme-toggle-nav {
+  background: var(--ta-surface) !important;
+  color: var(--ta-fg) !important;
+  border: 1px solid var(--ta-border) !important;
+}
+#cart-count {
+  background: var(--ta-fg) !important;
+  color: var(--ta-bg) !important;
+  border: none !important;
+}
+.btn-dark {
+  color: #fff !important;
+}
+
+/* ===== Guardas de visibilidad ===== */
+#shop select.form-select {
+  display: block;
+}
+#cart-count {
+  background: var(--ta-fg) !important;
+  color: var(--ta-bg) !important;
+}
+.carousel-item img {
+  width: 100%;
+  height: 60vh; /* 60% de la altura de pantalla */
+  object-fit: cover; /* recorta sin deformar */
+  object-position: center;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 40vh; /* más chico en celulares */
+  }
+}
+#cart-count {
+  background-color: #ff3333 !important; /* rojo */
+  color: #fff !important; /* texto blanco */
+}
+#ta-hero .carousel-item img {
+  width: 100%;
+  height: 70vh; /* ocupa 70% de la pantalla */
+  object-fit: cover; /* recorta sin deformar */
+  object-position: center;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+  #ta-hero .carousel-item img {
+    height: 50vh; /* menos alto en pantallas chicas */
   }
 }

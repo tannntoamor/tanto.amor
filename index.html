@@ -2,21 +2,22 @@
 <html lang="es">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <title>Tanto Amor</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
     <link
       href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Fira+Sans+Condensed:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link href="assets/css/style.css" rel="stylesheet" />
   </head>
   <body class="bg-white text-dark">
+    <!-- Navbar -->
     <nav
       class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm-sm"
     >
@@ -50,110 +51,132 @@
               <a class="nav-link" href="index.html">Inicio</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="ilustraciones.html">Ilustraciones</a>
-            </li>
-            <li class="nav-item">
               <a class="nav-link" href="tienda.html">Tienda</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="contacto.html">Contacto</a>
-            </li>
           </ul>
-          <a class="btn btn-dark ms-lg-3 position-relative" href="tienda.html">
-            Carrito
-            <span
-              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-secondary"
-              id="cart-count"
-              >0</span
-            >
+          <a href="tienda.html" class="btn btn-outline-dark ms-lg-3 position-relative">
+  Carrito
+  <span
+    id="cart-count"
+    class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+  >0</span>
+</a>
           </a>
         </div>
       </div>
     </nav>
 
-    <header class="py-5">
-      <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-7">
-            <h1 class="display-4 fw-normal ta-heading">Tanto Amor</h1>
-            <p class="lead text-secondary">
-              Usá arte rebelde, imperfecto y con actitud
-            </p>
-            <div class="d-flex gap-3">
-              <a href="ilustraciones.html" class="btn btn-dark btn-lg"
-                >Ver ilustraciones</a
-              >
-              <a href="tienda.html" class="btn btn-outline-dark btn-lg"
-                >Ir a la tienda</a
-              >
-            </div>
-          </div>
-          <div class="col-lg-5">
-            <img
-              src="assets/img/placeholder_4x3.png"
-              alt="Hero"
-              class="img-fluid border"
-            />
-          </div>
+    <!-- Carrusel Hero -->
+<section class="container-fluid p-0" id="ta-hero">
+  <div id="taCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="assets/img/CLUB.png" alt="Hero 1" />
+        <div class="carousel-caption d-none d-md-block">
+          <h5>NUEVO DROP</h5>
+          <p>Edición limitada</p>
+          <a href="tienda.html" class="btn btn-dark">Comprar ahora</a>
         </div>
       </div>
-    </header>
-    <section class="py-4">
-      <div class="container">
-        <div class="row g-4">
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm h-100">
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="assets/img/CREW.png" alt="Hero 2" />
+        <div class="carousel-caption d-none d-md-block">
+          <h5>VESTÍ TRADI</h5>
+          <p> Tattoo lifestyle👇</p>
+          <a href="tienda.html?cat=gorras" class="btn btn-dark">Ver gorras</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="assets/img/DEPT.png" alt="Hero 3" />
+        <div class="carousel-caption d-none d-md-block">
+          <h5>TANTO AMOR</h5>
+          <p>Clásicos reinterpretados</p>
+          <a href="tienda.html?cat=remeras" class="btn btn-dark">Ver remeras</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#taCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#taCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Siguiente</span>
+    </button>
+  </div>
+</section>
+
+    <!-- Colecciones -->
+    <section class="container py-5" id="ta-collections">
+      <h2 class="h4 fw-bold mb-3">Colecciones</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-4">
+          <a href="tienda.html?cat=remeras" class="text-decoration-none">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="assets/img/bloodykiss.png"
+                alt="Remeras"
+                class="card-img-top"
+              />
               <div class="card-body">
-                <h3 class="h4 ta-heading">SERIGRAFÍA</h3>
-                <p class="mb-0 text-secondary">
-                  Hechas con tintas al agua y plastisol
-                </p>
+                <h3 class="h6 fw-bold mb-0">Remeras</h3>
               </div>
             </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm h-100">
+          </a>
+        </div>
+        <div class="col-12 col-md-4">
+          <a href="tienda.html?cat=gorras" class="text-decoration-none">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="assets/img/cursed.png"
+                alt="Gorras"
+                class="card-img-top"
+              />
               <div class="card-body">
-                <h3 class="h4 ta-heading">DURABILIDAD</h3>
-                <p class="mb-0 text-secondary">
-                  Materia prima de la mejor calidad para que te dure para
-                  siempre
-                </p>
+                <h3 class="h6 fw-bold mb-0">Gorras</h3>
               </div>
             </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card border-0 shadow-sm h-100">
+          </a>
+        </div>
+        <div class="col-12 col-md-4">
+          <a href="tienda.html?cat=accesorios" class="text-decoration-none">
+            <div class="card h-100 shadow-sm">
+              <img
+                src="assets/img/sucioperofiel.png"
+                alt="Accesorios"
+                class="card-img-top"
+              />
               <div class="card-body">
-                <h3 class="h4 ta-heading">PERSONALIDAD</h3>
-                <p class="mb-0 text-secondary">Usá TantoAmor y destacá</p>
+                <h3 class="h6 fw-bold mb-0">Accesorios</h3>
               </div>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <section class="py-4">
-      <div class="container">
-        <h2 class="h4 ta-heading">Simulador (Entrega 1 de JS)</h2>
-        <p class="text-secondary">
-          Este simulador corre por <strong>consola</strong> y cuadros de diálogo
-          (<code>alert</code>, <code>prompt</code>, <code>confirm</code>).
-          Probalo abriendo la consola (F12) y ejecutando
-          <code>simuladorCompra()</code>, o usá el botón de prueba de abajo.
-        </p>
-        <button class="btn btn-outline-dark btn-sm" onclick="simuladorCompra()">
-          Probar simulador
-        </button>
-      </div>
-    </section>
-
+    <!-- Footer -->
     <footer class="py-4 border-top mt-5 bg-white">
       <div class="container text-center small text-muted">
         © 2025 Tanto Amor — Arte & actitud
+        <div class="d-flex gap-3 footer-links">
+          <a class="link-light" href="https://wa.me/5491155555555">WhatsApp</a>
+          <a class="link-light" href="https://instagram.com/tantoamor"
+            >Instagram</a
+          >
+          <a class="link-light" href="mailto:hola@tantoamor.com">Email</a>
+        </div>
       </div>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/shop.js"></script>
     <script src="assets/js/main.js"></script>
